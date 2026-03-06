@@ -1,0 +1,36 @@
+body
+{
+    background-color: rgba(0, 0, 0, 0.874);
+}
+.agency-image{
+  width:60vw;
+  max-width:320px;
+  height:40vh;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 20px 60px rgba(0,0,0,0.4);
+  margin-bottom:3rem;
+}
+
+.agency-img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.agency-title{
+  font-weight:700;
+  text-transform:uppercase;
+  text-align:center;
+  line-height:0.9;
+  font-size:7vw;
+}
+
+.agency-desc{
+  max-width:700px;
+  text-align:center;
+  margin-top:2rem;
+  color:#9ca3af;
+  line-height:1.7;
+  font-size:1rem;
+}
