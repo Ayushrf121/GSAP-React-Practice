@@ -1,6 +1,6 @@
-# React Animated Portfolio
+# React Animated Website
 
-A modern and interactive portfolio website built using **React**, **GSAP**, and **Tailwind CSS**.  
+A modern and interactive website built using **React**, **GSAP**, and **Tailwind CSS**.  
 This project focuses on smooth animations, page transitions, and clean UI design to create a visually engaging developer portfolio.
 
 ---
@@ -83,11 +83,5 @@ It helped me understand how modern portfolios combine **animation, UI design, an
 
 ---
 
-## Author
-
-**Ayush Rawat**
-
-BCA Student | Web Developer  
-Passionate about building modern web interfaces and interactive experiences.
 
 ---
